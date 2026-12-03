@@ -1,0 +1,15 @@
+{% extends 'base.html'%}
+
+{%block head_title%}Homepage{%endblock head_title%}
+
+{%block content%}
+
+<p>something to prove</p>
+
+<p> All the Visitors: {{all_visit_count}}</p>
+<p> All page visitors: {{page_visit_count}}</p>
+
+
+{%include 'snippets/welcome-user-msg.html'%}
+
+{%endblock content%}
