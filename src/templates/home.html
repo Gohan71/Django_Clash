@@ -9,6 +9,10 @@
 <p> All the Visitors: {{all_visit_count}}</p>
 <p> All page visitors: {{page_visit_count}}</p>
 
+{%if page_precent%}
+<p> Precentage of the page visitors: {{page_precent}}</p>
+{%endif%}
+
 
 {%include 'snippets/welcome-user-msg.html'%}
 
